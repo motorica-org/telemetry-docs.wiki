@@ -1,3 +1,9 @@
+Mechanical
+==========
+
+Theoretical profile
+-------------------
+
 ::
 
 	Handle  Description
