@@ -14,7 +14,7 @@ Theoretical profile
 	 0004   Characteristic Value (16bit enum)
 	 0005   Service: Generic Attribute (1801)
 	 0006   Service: Prosthetic Flex Status Service (e35c8bac-a062-4e3f-856d-2cfa87f2f171)
-	 0007   Characteristic: Prosthetic Flex Status Characteristic (58d3c1f4-b253-4055-9d02-3932126539f8, read, notify)
+	 0007   Characteristic: Prosthetic Flex Status Characteristic (e35c8910-a062-4e3f-856d-2cfa87f2f171, read, notify)
 	 0008   Characteristic Value (hex, 20 bytes) # TODO: we don't actually need 20b here
 
 Actual impl in telemetry.node-gatt-server
@@ -85,7 +85,7 @@ Actual impl in telemetry.node-gatt-server
         },
         {
           "type": "characteristic",
-          "uuid": "58d3c1f4b25340559d023932126539f8",
+          "uuid": "e35c8910a0624e3f856d2cfa87f2f171",
           "properties": 18,
           "secure": 0,
           "startHandle": 11,
